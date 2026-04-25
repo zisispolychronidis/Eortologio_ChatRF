@@ -1,18 +1,3 @@
-"""
-Εορτολόγιο Periodic Module για ChatRF
-======================================
-Αυτόματη πρωινή αναγγελία εορτών.
-Εξαρτάται από το dtmf_eortologio.py (κοινές συναρτήσεις).
-
-Τοποθέτηση: modules/periodic_eortologio.py
-
-Config (config.ini):
-    [Eortologio]
-    json_path      = data/databases/eortologio.json
-    morning_hour   = 9    # ώρα αναγγελίας (0-23)
-    morning_minute = 0    # λεπτό αναγγελίας
-"""
-
 from datetime import date, datetime
 from modules.base import PeriodicModule
 
