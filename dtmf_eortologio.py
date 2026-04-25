@@ -1,20 +1,3 @@
-"""
-Εορτολόγιο Module για το ChatRF
-============================
-Αναγγέλλει τις εορτές της ημέρας μέσω TTS.
-Υποστηρίζει σταθερές ΚΑΙ κινητές εορτές.
-
-DTMF: 8
-
-Τοποθέτηση:
-    modules/dtmf_eortologio.py
-    data/databases/eortologio.json
-
-Config (config.ini) — προαιρετικό:
-    [Eortologio]
-    json_path = data/databases/eortologio.json
-"""
-
 import json
 import os
 from datetime import date, timedelta
