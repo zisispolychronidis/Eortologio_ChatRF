@@ -8,8 +8,7 @@
 
 | Αρχείο | Τύπος | Περιγραφή |
 |--------|-------|-----------|
-| `modules/dtmf_eortologio.py` | DTMF Module | Αναγγελία κατόπιν αιτήματος (DTMF `8`) |
-| `modules/periodic_eortologio.py` | Periodic Module | Αυτόματη πρωινή αναγγελία |
+| `modules/dtmf_eortologio.py` | DTMF Module | Το module για την αναγγελία εορτών |
 | `data/databases/eortologio.json` | Δεδομένα | Το εορτολόγιο (σταθερές & κινητές εορτές) |
 
 ---
@@ -21,8 +20,7 @@
 ```
 ChatRF/
 ├── modules/
-│   ├── dtmf_eortologio.py
-│   └── periodic_eortologio.py
+│   └── dtmf_eortologio.py
 └── data/
     └── databases/
         └── eortologio.json
@@ -55,12 +53,10 @@ ChatRF/
 
 ```ini
 [Eortologio]
-json_path      = data/databases/eortologio.json  ; path προς το αρχείο εορτολογίου
-morning_hour   = 9                       ; ώρα πρωινής αναγγελίας (0-23)
-morning_minute = 0                       ; λεπτό πρωινής αναγγελίας
+json_path      = data/databases/eortologio.json
+morning_hour   = 9
+morning_minute = 0
 ```
-
-Για να απενεργοποιήσεις την πρωινή αναγγελία, αφαίρεσε το `periodic_eortologio.py` από τον φάκελο `modules/`.
 
 ---
 
